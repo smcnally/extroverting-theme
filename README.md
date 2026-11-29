@@ -121,6 +121,32 @@ are excluded from the page cache.
 questions and the scored result but not IQ's `intro`/`success` copy — when the
 provider passes that through, the blocks render it unchanged.
 
+## 2027 design system (Mean Business Bold Evolution)
+
+This theme implements the Mean Business 2027+ design direction: a shared
+neutral base (Ink `#0A0F14` / Paper `#F7F8F5` / Line `#D6D9D1`) with the
+Extroverting primary **Forest `#1B4D3E`** and accent **Marigold `#E8A623`**,
+plus the parent's inherited grammar (Signal Teal `#1F7A6B` for links and
+eyebrows; **Brass `#C9A227`** reserved for Mean Business brand marks).
+
+- **Tokens**: machine-readable copy in [`docs/design-tokens-2027.json`](docs/design-tokens-2027.json);
+  live values in `theme.json` (`--wp--preset--color--*`).
+- **Type stack** (open/libre, served by [Bunny Fonts](https://bunny.net/fonts/),
+  enqueued in `functions.php` for frontend + both editors): **Saira Condensed**
+  display (h1–h6, wordmark, eyebrows — uppercase, tight tracking), **Inter** body,
+  **JetBrains Mono** for data-forward numerals (date cells, counts, scores, OTP).
+- **Deco motifs** (`style-components.css`, "2027 Deco layer"): double rules for
+  major section heads and above the footer (`.ext-deco-rule`), 12px corner
+  notches on solid-ink feature cards (`.ext-hero`, `.ext-dash-head`,
+  `.ext-quiz-teaser`, `.ext-agegate`), CTA micro-interactions. Notches are
+  never applied to photo heroes — the credit pill would be clipped.
+- **Grid**: 1280px wide / 720px content (`layout.wideSize`).
+- **Accessibility**: contrast pairs verified AA+ — see
+  `docs/design-tokens-2027.json` → `accessibility.verifiedPairs`.
+
+Design work is guidance, not law: tokens are the contract, components adapt.
+
 ## License
 
 GPL-2.0-or-later
+

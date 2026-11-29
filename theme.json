@@ -6,50 +6,56 @@
 		"useRootPaddingAwareAlignments": true,
 		"layout": {
 			"contentSize": "720px",
-			"wideSize": "1080px"
+			"wideSize": "1280px"
 		},
 		"color": {
 			"defaultPalette": false,
 			"palette": [
-				{ "slug": "ink", "name": "Ink (deep pine)", "color": "#16241d" },
-				{ "slug": "ink-2", "name": "Ink raised", "color": "#22382e" },
-				{ "slug": "ink-3", "name": "Ink border", "color": "#2f4a3c" },
-				{ "slug": "paper", "name": "Paper (green-tinted bone)", "color": "#f4f5ef" },
+				{ "slug": "ink", "name": "Ink (neutral)", "color": "#0A0F14" },
+				{ "slug": "ink-2", "name": "Ink raised", "color": "#142419" },
+				{ "slug": "ink-3", "name": "Ink border", "color": "#234133" },
+				{ "slug": "paper", "name": "Paper", "color": "#F7F8F5" },
+				{ "slug": "soft", "name": "Soft surface", "color": "#F1F3ED" },
 				{ "slug": "card", "name": "Card", "color": "#ffffff" },
-				{ "slug": "marigold", "name": "Marigold (accent)", "color": "#efa61b" },
+				{ "slug": "forest", "name": "Forest (primary)", "color": "#1B4D3E" },
+				{ "slug": "marigold", "name": "Marigold (accent)", "color": "#E8A623" },
 				{ "slug": "marigold-deep", "name": "Marigold deep", "color": "#c9820a" },
 				{ "slug": "marigold-soft", "name": "Marigold soft", "color": "#fbe7bf" },
-				{ "slug": "teal", "name": "Teal (secondary)", "color": "#2e6d5c" },
+				{ "slug": "teal", "name": "Signal teal (Mean Business)", "color": "#1F7A6B" },
 				{ "slug": "teal-soft", "name": "Teal soft", "color": "#dbe9e3" },
-				{ "slug": "line", "name": "Hairline", "color": "#d9dccf" },
+				{ "slug": "line", "name": "Hairline", "color": "#D6D9D1" },
 				{ "slug": "line-dark", "name": "Hairline dark", "color": "#3a5446" },
-				{ "slug": "text", "name": "Text", "color": "#1b241f" },
+				{ "slug": "text", "name": "Text", "color": "#131A16" },
 				{ "slug": "muted", "name": "Muted", "color": "#5c665e" },
 				{ "slug": "muted-2", "name": "Muted 2", "color": "#8a938b" },
 				{ "slug": "danger", "name": "Danger", "color": "#b23b2e" },
 				{ "slug": "danger-soft", "name": "Danger soft", "color": "#f3ddd9" },
 				{ "slug": "white", "name": "White", "color": "#ffffff" },
-				{ "slug": "on-dark", "name": "On dark", "color": "#cdd6cd" }
+				{ "slug": "on-dark", "name": "On dark", "color": "#cdd6cd" },
+				{ "slug": "mb-indigo", "name": "Mean Business indigo", "color": "#1E2A78" },
+				{ "slug": "brass", "name": "Mean Business brass", "color": "#C9A227" }
 			],
 			"gradients": [
-				{ "slug": "hero", "name": "Hero", "gradient": "linear-gradient(135deg, #22382e 0%, #2e6d5c 100%)" },
+				{ "slug": "hero", "name": "Hero", "gradient": "linear-gradient(135deg, #142419 0%, #1B4D3E 100%)" },
 				{ "slug": "hero-2", "name": "Hero (venue map)", "gradient": "linear-gradient(135deg, #dbe9e3 0%, #cfe0d8 100%)" }
 			]
 		},
 		"typography": {
 			"fontFamilies": [
 				{
-					"slug": "archivo",
-					"name": "Archivo",
-					"fontFamily": "\"Archivo\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
-					"fontFace": [
-						{
-							"fontFamily": "Archivo",
-							"fontStyle": "normal",
-							"fontWeight": "450",
-							"src": [ "url('https://fonts.bunny.net/css?family=archivo:450,600,700,800,900') format('css') " ]
-						}
-					]
+					"slug": "display",
+					"name": "Saira Condensed (Display)",
+					"fontFamily": "\"Saira Condensed\", sans-serif-condensed, \"Arial Narrow\", sans-serif"
+				},
+				{
+					"slug": "body",
+					"name": "Inter (Body)",
+					"fontFamily": "\"Inter\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
+				},
+				{
+					"slug": "mono",
+					"name": "JetBrains Mono (Data)",
+					"fontFamily": "\"JetBrains Mono\", ui-monospace, \"SFMono-Regular\", Menlo, Consolas, monospace"
 				}
 			],
 			"fluid": true,
@@ -84,8 +90,8 @@
 		},
 		"shadow": {
 			"presets": [
-				{ "slug": "1", "name": "Shadow 1", "shadow": "0 1px 2px rgba(20,36,29,.06), 0 6px 18px rgba(20,36,29,.07)" },
-				{ "slug": "2", "name": "Shadow 2", "shadow": "0 12px 40px rgba(20,36,29,.20)" }
+				{ "slug": "1", "name": "Shadow 1", "shadow": "0 1px 2px rgba(10,15,20,.06), 0 6px 18px rgba(10,15,20,.07)" },
+				{ "slug": "2", "name": "Shadow 2", "shadow": "0 12px 40px rgba(10,15,20,.20)" }
 			]
 		},
 		"custom": {
@@ -93,7 +99,7 @@
 		}
 	},
 	"styles": {
-		"fontFamily": "archivo",
+		"fontFamily": "body",
 		"color": {
 			"background": "var(--wp--preset--color--paper)",
 			"text": "var(--wp--preset--color--text)"
@@ -101,14 +107,14 @@
 		"typography": {
 			"fontSize": "var(--wp--preset--font-size--body)",
 			"lineHeight": "1.5",
-			"fontWeight": "450"
+			"fontWeight": "400"
 		},
 		"elements": {
 			"heading": {
-				"typography": { "fontWeight": "800", "lineHeight": "1.05", "letterSpacing": "-.01em" },
+				"typography": { "fontFamily": "display", "fontWeight": "800", "lineHeight": "1.05", "letterSpacing": "-.01em" },
 				"color": { "text": "var(--wp--preset--color--text)" }
 			},
-			"h1": { "typography": { "fontWeight": "900", "fontSize": "var(--wp--preset--font-size--xx-large)", "letterSpacing": "-.03em" } },
+			"h1": { "typography": { "fontWeight": "900", "fontSize": "var(--wp--preset--font-size--xx-large)", "letterSpacing": "-.02em", "textTransform": "uppercase" } },
 			"h2": { "typography": { "fontSize": "var(--wp--preset--font-size--large)" } },
 			"h3": { "typography": { "fontSize": "var(--wp--preset--font-size--medium)" } },
 			"link": { "color": { "text": "var(--wp--preset--color--teal)" } },
@@ -122,11 +128,11 @@
 		},
 		"blocks": {
 			"core/site-title": {
-				"typography": { "fontWeight": "900", "fontSize": "23px", "letterSpacing": "-.03em" },
+				"typography": { "fontFamily": "display", "fontWeight": "800", "fontSize": "23px", "letterSpacing": "-.02em" },
 				"color": { "text": "#fff" }
 			},
 			"core/separator": { "border": { "color": "var(--wp--preset--color--line)" } },
-			"core/post-title": { "typography": { "fontWeight": "900" } }
+			"core/post-title": { "typography": { "fontFamily": "display", "fontWeight": "900" } }
 		}
 	},
 	"templateParts": [

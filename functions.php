@@ -59,8 +59,20 @@ function extroverting_assets() {
 		array(),
 		$css_ver
 	);
+	// 2027 type stack — open/libre faces served by Bunny Fonts (privacy-
+	// friendly mirror; CSS API returns @font-face with woff2 + unicode-range
+	// and font-display: swap). Saira Condensed display, Inter body/UI,
+	// JetBrains Mono for data. Font-family presets live in theme.json.
+	wp_enqueue_style(
+		'extroverting-fonts',
+		'https://fonts.bunny.net/css?family=saira-condensed:600,700,800,900|inter:400,500,600,700,800|jetbrains-mono:400,600,700&display=swap',
+		array(),
+		null
+	);
+
 	// Editor style: share the same component CSS in the Site Editor canvas.
 	add_editor_style( 'style-components.css' );
+	add_editor_style( 'https://fonts.bunny.net/css?family=saira-condensed:600,700,800,900|inter:400,500,600,700,800|jetbrains-mono:400,600,700&display=swap' );
 
 	// Load the quiz block styles in the head on quiz surfaces so the server-
 	// rendered template doesn't flash unstyled before render_block enqueues it.
@@ -96,6 +108,22 @@ function extroverting_assets() {
 	);
 }
 add_action( 'wp_enqueue_scripts', 'extroverting_assets' );
+
+/**
+ * Load the 2027 type stack inside the block editors (Site Editor canvas and
+ * post editor use separate asset pipelines from the frontend).
+ *
+ * @return void
+ */
+function extroverting_editor_fonts() {
+	wp_enqueue_style(
+		'extroverting-fonts',
+		'https://fonts.bunny.net/css?family=saira-condensed:600,700,800,900|inter:400,500,600,700,800|jetbrains-mono:400,600,700&display=swap',
+		array(),
+		null
+	);
+}
+add_action( 'enqueue_block_editor_assets', 'extroverting_editor_fonts' );
 
 /**
  * Block/editor enhancements — patterns, block styles, bindings docs.

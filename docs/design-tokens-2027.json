@@ -1,0 +1,146 @@
+{
+  "$schema": "https://design-tokens.org/draft-2027",
+  "system": "Mean Business 2027+ Bold Evolution",
+  "brand": "Extroverting",
+  "parent": "Mean Business",
+  "color": {
+    "extroverting": {
+      "primary": {
+        "name": "Forest",
+        "value": "#1B4D3E",
+        "usage": "brand primary: tags, hero gradient, chip text"
+      },
+      "accent": {
+        "name": "Marigold",
+        "value": "#E8A623",
+        "usage": "action accent: buttons, live dots, tab current"
+      },
+      "accent-deep": {
+        "name": "Marigold deep",
+        "value": "#C9820A",
+        "usage": "hover/focus tints"
+      },
+      "accent-soft": {
+        "name": "Marigold soft",
+        "value": "#FBE7BF",
+        "usage": "soft highlight fills"
+      },
+      "surface-soft": {
+        "name": "Soft",
+        "value": "#F1F3ED",
+        "usage": "soft secondary surfaces, skeletons"
+      }
+    },
+    "shared-neutrals": {
+      "ink": "#0A0F14",
+      "paper": "#F7F8F5",
+      "line": "#D6D9D1"
+    },
+    "parent-inherited": {
+      "signal-teal": {
+        "name": "Signal teal (Mean Business)",
+        "value": "#1F7A6B",
+        "usage": "links, eyebrows, secondary grammar"
+      },
+      "brass": {
+        "name": "Mean Business brass",
+        "value": "#C9A227",
+        "usage": "reserved: parent-brand marks (footer lockup)"
+      },
+      "mb-indigo": {
+        "name": "Mean Business indigo",
+        "value": "#1E2A78",
+        "usage": "reserved: parent cross-promo surfaces"
+      }
+    },
+    "derived": {
+      "ink-2": "#142419",
+      "ink-3": "#234133",
+      "text": "#131A16",
+      "teal-soft": "#dbe9e3",
+      "line-dark": "#3a5446"
+    }
+  },
+  "typography": {
+    "source": "Bunny Fonts CSS API (open/libre); loaded via functions.php",
+    "display": {
+      "family": "Saira Condensed",
+      "weights": [
+        600,
+        700,
+        800,
+        900
+      ],
+      "fallbacks": "sans-serif-condensed, Arial Narrow, sans-serif",
+      "usage": "h1-h6, wordmark, eyebrows, kickers; uppercase + tight tracking"
+    },
+    "body": {
+      "family": "Inter",
+      "weights": [
+        400,
+        500,
+        600,
+        700,
+        800
+      ],
+      "fallbacks": "system-ui, -apple-system, Segoe UI, Roboto, sans-serif",
+      "usage": "body, UI controls"
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "weights": [
+        400,
+        600,
+        700
+      ],
+      "fallbacks": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+      "usage": "data-forward numerals: date cells, counts, scores, OTP inputs"
+    }
+  },
+  "grid": {
+    "columns": 12,
+    "gutter": "24px",
+    "maxWidth": "1280px",
+    "contentWidth": "720px"
+  },
+  "motifs": {
+    "singleRule": "1px hairline — rows, dividers",
+    "doubleRule": "3px double line — major section heads (.ext-sect-head), footer (.ext-deco-rule)",
+    "cornerNotch": "12px stepped clip-path corners (8px ≤640px) on solid ink cards: .ext-hero, .ext-dash-head, .ext-quiz-teaser, .ext-agegate — never on photo heroes (credit pill clipping)",
+    "displayCaps": "uppercase condensed display for h1 + wordmark + eyebrows",
+    "steppedScale": "fluid type steps 14/16/20/28/42/52px"
+  },
+  "motion": {
+    "ctaMicroInteraction": "translateY(-1px) hover, +1px active, .12s ease",
+    "reducedMotion": "all transforms/animations disabled under prefers-reduced-motion"
+  },
+  "accessibility": {
+    "target": "WCAG 2.2 AA+",
+    "verifiedPairs": [
+      {
+        "pair": "text #131A16 on paper #F7F8F5",
+        "ratio": 16.6
+      },
+      {
+        "pair": "forest #1B4D3E on teal-soft #dbe9e3",
+        "ratio": 7.7
+      },
+      {
+        "pair": "brass #C9A227 on ink #0A0F14",
+        "ratio": 7.97
+      },
+      {
+        "pair": "marigold #E8A623 vs button text #241a02",
+        "ratio": 8.07
+      },
+      {
+        "pair": "signal teal #1F7A6B on paper #F7F8F5",
+        "ratio": 4.86
+      },
+      {
+        "pair": "muted #5c665e on soft #F1F3ED",
+        "ratio": 4.66
+      }
+    ]
+  }
+}

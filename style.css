@@ -4,7 +4,7 @@ Theme URI: https://extroverting.example/
 Author: Mean Business
 Author URI: https://meanbusiness.example/
 Description: Block theme for Extroverting — the multi-city local events calendar. Design tokens, templates, and component styles for the L0 core (city landers, event detail, dashboard, accounts), plus provider-agnostic quiz blocks. No cannabis assumptions live in the theme; the quiz source supplies its own copy.
-Version: 0.3.0
+Version: 0.4.0
 Requires at least: 6.6
 Tested up to: 6.9
 Requires PHP: 8.0
@@ -16,7 +16,11 @@ Tags: block-theme, two-columns, custom-colors, custom-logo, custom-menu, editor-
 
 /* Component styles that theme.json cannot express. The token values live
    in theme.json; this file adds structural/component CSS ported from the
-   approved prototype (extroverting/mockup.html). */
+   approved prototype (extroverting/mockup.html).
+
+   NOTE: the masthead rules below must stay in sync with the canonical
+   copies in style-components.css (source of truth), which is also what
+   the post editor loads via add_editor_style(). */
 
 :root {
 	--ext-tap: 48px;
@@ -35,7 +39,7 @@ Tags: block-theme, two-columns, custom-colors, custom-logo, custom-menu, editor-
 	box-shadow: 0 1px 0 var(--wp--preset--color--ink-3);
 }
 .ext-masthead .bar {
-	max-width: 1080px;
+	max-width: 1280px;
 	margin: 0 auto;
 	padding: 8px 20px;
 	display: flex;
@@ -43,10 +47,11 @@ Tags: block-theme, two-columns, custom-colors, custom-logo, custom-menu, editor-
 	gap: 12px;
 }
 .ext-wordmark {
-	font-weight: 900;
-	font-stretch: 120%;
-	font-size: 20px;
-	letter-spacing: -.03em;
+	font-family: var(----wp--preset--font-family--display);
+	font-weight: 800;
+	font-size: 21px;
+	text-transform: uppercase;
+	letter-spacing: -.01em;
 	color: #fff;
 	line-height: 1;
 	text-decoration: none;

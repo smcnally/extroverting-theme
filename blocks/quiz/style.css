@@ -26,9 +26,9 @@
 }
 
 .ext-quiz-intro .ext-intro-title {
+	font-family: var(--wp--preset--font-family--display);
 	font-size: clamp(24px, 4vw, 32px);
 	font-weight: 900;
-	font-stretch: 118%;
 	margin: 0 0 4px;
 }
 
