@@ -47,7 +47,7 @@ Tags: block-theme, two-columns, custom-colors, custom-logo, custom-menu, editor-
 	gap: 12px;
 }
 .ext-wordmark {
-	font-family: var(----wp--preset--font-family--display);
+	font-family: var(--wp--preset--font-family--display);
 	font-weight: 800;
 	font-size: 21px;
 	text-transform: uppercase;

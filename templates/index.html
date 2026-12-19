@@ -91,23 +91,23 @@
 			$ext_visible = array_slice( $ext_cities_with_events, 0, 5 );
 			$ext_hidden  = array_slice( $ext_cities_with_events, 5 );
 			?>
-			<h2 style="font-size:16px;font-weight:800;color:var(--wp--preset--color--muted);margin:0 0 12px"><?php esc_html_e( 'Additional Cities Coming Soon', 'extroverting' ); ?></h2>
-			<div class="ext-chips" style="margin:0">
+			<h2 class="ext-cities-head"><?php esc_html_e( 'Additional Cities Coming Soon', 'extroverting' ); ?></h2>
+			<div class="ext-chips ext-chips--flush">
 				<?php foreach ( $ext_visible as $ext_item ) : $ext_c = $ext_item['post']; ?>
-					<a class="ext-chip" style="text-decoration:none" href="<?php echo esc_url( get_permalink( $ext_c ) ); ?>"><?php echo esc_html( get_the_title( $ext_c ) ); ?></a>
+					<a class="ext-chip ext-chip--plain" href="<?php echo esc_url( get_permalink( $ext_c ) ); ?>"><?php echo esc_html( get_the_title( $ext_c ) ); ?></a>
 				<?php endforeach; ?>
 				<?php if ( $ext_hidden ) : ?>
-					<details style="display:inline">
-						<summary class="ext-chip" style="cursor:pointer;list-style:none;display:inline-flex;align-items:center"><?php esc_html_e( 'More', 'extroverting' ); ?> +<?php echo esc_html( (string) count( $ext_hidden ) ); ?></summary>
-						<div class="ext-chips" style="margin-top:12px">
+					<details class="ext-more">
+						<summary class="ext-chip ext-chip--plain ext-more-summary"><?php esc_html_e( 'More', 'extroverting' ); ?> +<?php echo esc_html( (string) count( $ext_hidden ) ); ?></summary>
+						<div class="ext-chips ext-chips--stack">
 							<?php foreach ( $ext_hidden as $ext_item ) : $ext_c = $ext_item['post']; ?>
-								<a class="ext-chip" style="text-decoration:none" href="<?php echo esc_url( get_permalink( $ext_c ) ); ?>"><?php echo esc_html( get_the_title( $ext_c ) ); ?></a>
+								<a class="ext-chip ext-chip--plain" href="<?php echo esc_url( get_permalink( $ext_c ) ); ?>"><?php echo esc_html( get_the_title( $ext_c ) ); ?></a>
 							<?php endforeach; ?>
 						</div>
 					</details>
 				<?php endif; ?>
 				<?php if ( empty( $ext_cities_with_events ) ) : ?>
-					<span class="ext-chip soon" style="cursor:default"><?php esc_html_e( 'No cities with events yet — new ones land regularly.', 'extroverting' ); ?></span>
+					<span class="ext-chip soon ext-chip--soon"><?php esc_html_e( 'No cities with events yet — new ones land regularly.', 'extroverting' ); ?></span>
 				<?php endif; ?>
 			</div>
 		</div>
