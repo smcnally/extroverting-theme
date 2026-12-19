@@ -6,6 +6,9 @@
 	<div class="ext-wrap narrow">
 		<h1><?php the_title(); ?></h1>
 		<?php the_content(); ?>
+<?php if ( is_page( 'about' ) ) : ?>
+		<p class="ext-parent-note"><?php esc_html_e( 'Part of', 'extroverting' ); ?> <span class="ext-parent-mark"><?php esc_html_e( 'Mean Business', 'extroverting' ); ?></span></p>
+<?php endif; ?>
 	</div>
 	<!-- /wp:html -->
 </main>

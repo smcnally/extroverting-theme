@@ -711,11 +711,12 @@
 	}
 }
 
-/* Parent-brand lockup (footer). Brass is reserved for Mean Business marks. */
+/* Parent-brand lockup (about page). Brass is reserved for Mean Business marks. */
 .ext-parent-mark {
 	color: var(--wp--preset--color--brass);
 	font-weight: 700;
 }
+.ext-parent-note { margin-top: 24px; font-size: 14px; color: var(--wp--preset--color--muted); }
 
 /* Mono utility for data-forward figures. */
 .ext-mono { font-family: var(--wp--preset--font-family--mono); }
